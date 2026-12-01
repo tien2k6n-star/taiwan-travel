@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>台灣慢旅行 | Taiwan Slow Travel</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  background: #f8f7f2;
+  color: #34433b;
+  line-height: 1.7;
+}
+
+header {
+  background: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px #0000000c;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #54766b;
+}
+
+nav a {
+  text-decoration: none;
+  color: #45574f;
+  margin-left: 24px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #d58c70;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 100px 9%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #1b302a99, #1b302a15),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600")
+    center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.35;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d58c70;
+  color: white;
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #b97057;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 80px 9%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title small {
+  color: #c18b70;
+  letter-spacing: 3px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  margin-top: 8px;
+}
+
+.intro {
+  text-align: center;
+  max-width: 750px;
+  margin: auto;
+  color: #69766f;
+}
+
+.places {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #0000000c;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 23px;
+}
+
+.card h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+  color: #54766b;
+}
+
+.card p {
+  color: #777;
+  font-size: 14px;
+}
+
+.experience {
+  background: #e9eee7;
+  text-align: center;
+}
+
+.experience h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.experience p {
+  max-width: 650px;
+  margin: auto;
+  color: #68776e;
+}
+
+.tips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: center;
+}
+
+.tip {
+  padding: 30px 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+.tip span {
+  font-size: 35px;
+}
+
+.tip h3 {
+  margin: 12px 0;
+  color: #54766b;
+}
+
+footer {
+  background: #354c43;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer p {
+  font-size: 13px;
+  color: #d5ded8;
+}
+
+@media(max-width: 750px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 480px;
+    padding: 70px 7%;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .places, .tips {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">旅・TAIWAN SLOW</div>
+  <nav>
+    <a href="#home">首頁</a>
+    <a href="#about">旅行理念</a>
+    <a href="#places">景點介紹</a>
+    <a href="#tips">旅行資訊</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h1>把時間<br>留給風景。</h1>
+    <p>
+      放慢腳步，探索台灣的自然風光、文化故事與在地生活。
+      讓每一次旅行，都成為美好的回憶。
+    </p>
+    <a href="#places" class="btn">探索台灣景點 →</a>
+  </div>
+</div>
+
+<section id="about">
+  <div class="section-title">
+    <small>ABOUT SLOW TRAVEL</small>
+    <h2>關於慢旅行</h2>
+  </div>
+  <p class="intro">
+    慢旅行不只是到達目的地，而是享受旅途中的每一個瞬間。
+    用自己的步調認識台灣，品嚐在地美食，
+    感受城市文化，欣賞大自然的美麗。
+  </p>
+</section>
+
+<section id="places">
+  <div class="section-title">
+    <small>DISCOVER TAIWAN</small>
+    <h2>探索台灣</h2>
+    <p>三個城市，三種不同的旅行體驗。</p>
+  </div>
+
+  <div class="places">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1470004914212-05527e49370b?w=800" alt="台北城市風景">
+      <div class="card-content">
+        <h3>台北 Taipei</h3>
+        <p>
+          探索台北101、故宮博物院與士林夜市，
+          感受現代城市與傳統文化的魅力。
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="台南自然風景">
+      <div class="card-content">
+        <h3>台南 Tainan</h3>
+        <p>
+          漫步古老街道，參觀赤崁樓，
+          品嚐牛肉湯、擔仔麵等在地美食。
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800" alt="高雄城市風景">
+      <div class="card-content">
+        <h3>高雄 Kaohsiung</h3>
+        <p>
+          欣賞愛河與駁二藝術特區，
+          到旗津看海，享受南台灣的陽光。
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="experience">
+  <h2>旅行，是一種生活態度。</h2>
+  <p>
+    不必趕時間，也不必追逐每一個景點。
+    找一家咖啡店，看看風景，走進當地人的生活，
+    發現台灣最真實的美好。
+  </p>
+</section>
+
+<section id="tips">
+  <div class="section-title">
+    <small>TRAVEL TIPS</small>
+    <h2>旅行小提醒</h2>
+  </div>
+
+  <div class="tips">
+    <div class="tip">
+      <span>🚆</span>
+      <h3>交通方式</h3>
+      <p>可以搭乘捷運、火車及高鐵，方便探索各地。</p>
+    </div>
+
+    <div class="tip">
+      <span>🍜</span>
+      <h3>在地美食</h3>
+      <p>品嚐夜市小吃，體驗台灣豐富的飲食文化。</p>
+    </div>
+
+    <div class="tip">
+      <span>📷</span>
+      <h3>旅行紀錄</h3>
+      <p>用照片記錄旅途，收藏每一個美好瞬間。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h3>TAIWAN SLOW TRAVEL</h3>
+  <p>放慢腳步，發現台灣的美。</p>
+  <p>© 2026 Taiwan Slow Travel | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
